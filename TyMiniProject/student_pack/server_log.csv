@@ -1,0 +1,601 @@
+timestamp,server,level,response_ms,message
+2025-03-10 08:00:48,web-01,INFO,185,User login successful
+2025-03-10 08:01:43,db-02,INFO,359,Request completed
+2025-03-10 08:03:51,web-01,ERROR,1347,Database connection refused
+2025-03-10 08:06:20,db-01,ERROR,1407,Disk write failed
+2025-03-10 08:08:27,web-02,INFO,852,Request completed
+2025-03-10 08:09:27,db-02,INFO,222,User login successful
+2025-03-10 08:10:42,app-01,WARN,739,Disk usage above 80 percent
+2025-03-10 08:12:33,app-01,INFO,132,Scheduled job finished
+2025-03-10 08:14:50,db-01,ERROR,2888,Service crashed and restarted
+2025-03-10 08:15:30,db-01,WARN,1043,Certificate expires soon
+2025-03-10 08:17:22,db-01,ERROR,1142,Connection timed out
+2025-03-10 08:18:40,app-01,INFO,229,Request completed
+2025-03-10 08:20:37,app-01,INFO,296,User login successful
+2025-03-10 08:22:31,app-01,INFO,246,Scheduled job finished
+2025-03-10 08:23:09,db-01,INFO,433,Scheduled job finished
+2025-03-10 08:24:31,web-02,INFO,848,Scheduled job finished
+2025-03-10 08:25:47,db-02,INFO,108,User login successful
+2025-03-10 08:26:15,app-01,INFO,143,User login successful
+2025-03-10 08:27:55,web-02,INFO,912,Scheduled job finished
+2025-03-10 08:30:12,web-02,INFO,836,Scheduled job finished
+2025-03-10 08:32:49,app-01,INFO,329,Health check passed
+2025-03-10 08:34:51,app-01,INFO,180,Health check passed
+2025-03-10 08:37:17,web-01,INFO,116,User login successful
+2025-03-10 08:38:17,db-02,INFO,112,Cache refreshed
+2025-03-10 08:40:14,db-01,INFO,430,Backup completed
+2025-03-10 08:40:36,db-02,INFO,354,Backup completed
+2025-03-10 08:42:23,web-01,INFO,140,Cache refreshed
+2025-03-10 08:42:43,db-02,INFO,214,Health check passed
+2025-03-10 08:43:48,db-01,INFO,480,Backup completed
+2025-03-10 08:46:17,db-01,ERROR,1765,Database connection refused
+2025-03-10 08:48:55,db-01,INFO,466,Backup completed
+2025-03-10 08:51:20,web-01,INFO,245,Backup completed
+2025-03-10 08:52:41,web-01,INFO,350,Request completed
+2025-03-10 08:53:22,db-02,INFO,115,Health check passed
+2025-03-10 08:54:14,web-02,INFO,991,User login successful
+2025-03-10 08:55:41,db-01,INFO,376,User login successful
+2025-03-10 08:58:19,db-02,INFO,239,Cache refreshed
+2025-03-10 09:00:14,app-02,INFO,371,Request completed
+2025-03-10 09:01:37,web-02,WARN,971,Certificate expires soon
+2025-03-10 09:02:55,db-01,WARN,472,Disk usage above 80 percent
+2025-03-10 09:04:13,web-01,INFO,229,Request completed
+2025-03-10 09:06:44,web-02,INFO,958,User login successful
+2025-03-10 09:09:22,web-02,INFO,1002,Health check passed
+2025-03-10 09:11:43,web-02,INFO,918,User login successful
+2025-03-10 09:12:27,web-01,INFO,241,Cache refreshed
+2025-03-10 09:14:32,app-02,INFO,167,Scheduled job finished
+2025-03-10 09:15:17,web-01,INFO,233,Request completed
+2025-03-10 09:16:40,web-02,INFO,939,User login successful
+2025-03-10 09:18:48,web-02,INFO,837,Request completed
+2025-03-10 09:21:01,db-01,ERROR,2335,Disk write failed
+2025-03-10 09:21:24,web-01,INFO,181,User login successful
+2025-03-10 09:23:28,app-02,INFO,345,Request completed
+2025-03-10 09:24:30,app-02,ERROR,1779,Out of memory
+2025-03-10 09:26:46,app-01,INFO,394,Scheduled job finished
+2025-03-10 09:29:10,web-02,INFO,821,Request completed
+2025-03-10 09:31:48,web-01,INFO,89,Request completed
+2025-03-10 09:34:10,db-01,INFO,431,User login successful
+2025-03-10 09:34:44,db-01,ERROR,1380,Connection timed out
+2025-03-10 09:35:21,db-02,INFO,286,Request completed
+2025-03-10 09:36:44,db-01,INFO,477,Request completed
+2025-03-10 09:38:51,db-02,INFO,347,Backup completed
+2025-03-10 09:40:17,web-02,INFO,870,User login successful
+2025-03-10 09:41:44,app-02,WARN,1040,Memory usage high
+2025-03-10 09:44:01,app-01,INFO,147,Request completed
+2025-03-10 09:46:18,db-01,INFO,211,Request completed
+2025-03-10 09:48:55,web-02,INFO,777,Backup completed
+2025-03-10 09:49:32,web-02,INFO,790,Cache refreshed
+2025-03-10 09:52:11,db-02,INFO,414,Health check passed
+2025-03-10 09:52:33,db-02,INFO,233,Scheduled job finished
+2025-03-10 09:53:19,web-02,INFO,764,Scheduled job finished
+2025-03-10 09:54:18,app-01,INFO,217,Scheduled job finished
+2025-03-10 09:56:05,web-02,INFO,845,Health check passed
+2025-03-10 09:58:30,app-01,INFO,136,Request completed
+2025-03-10 10:00:38,app-01,WARN,691,Slow query detected
+2025-03-10 10:02:05,web-02,INFO,992,Scheduled job finished
+2025-03-10 10:04:14,db-01,ERROR,1154,Database connection refused
+2025-03-10 10:06:53,web-01,INFO,358,Health check passed
+2025-03-10 10:07:50,app-02,WARN,695,Memory usage high
+2025-03-10 10:08:20,app-01,INFO,237,Scheduled job finished
+2025-03-10 10:09:06,app-01,INFO,318,Health check passed
+2025-03-10 10:10:05,web-02,INFO,800,Cache refreshed
+2025-03-10 10:10:31,web-02,INFO,880,Cache refreshed
+2025-03-10 10:11:54,app-01,INFO,165,Cache refreshed
+2025-03-10 10:12:23,app-02,INFO,375,Backup completed
+2025-03-10 10:14:01,web-02,INFO,1047,User login successful
+2025-03-10 10:16:03,app-01,INFO,145,Backup completed
+2025-03-10 10:17:52,db-02,INFO,354,Backup completed
+2025-03-10 10:18:19,web-01,INFO,193,User login successful
+2025-03-10 10:19:46,web-01,WARN,744,Memory usage high
+2025-03-10 10:21:26,app-02,INFO,401,Request completed
+2025-03-10 10:23:24,db-01,ERROR,1090,Service crashed and restarted
+2025-03-10 10:23:44,db-01,INFO,435,Scheduled job finished
+2025-03-10 10:24:54,app-01,INFO,450,Backup completed
+2025-03-10 10:26:34,db-02,INFO,233,Health check passed
+2025-03-10 10:28:13,db-02,INFO,286,Scheduled job finished
+2025-03-10 10:29:48,db-01,ERROR,1861,Service crashed and restarted
+2025-03-10 10:30:52,db-01,INFO,367,Health check passed
+2025-03-10 10:31:12,app-01,INFO,330,Health check passed
+2025-03-10 10:32:54,app-02,INFO,249,Health check passed
+2025-03-10 10:35:15,db-02,INFO,123,Backup completed
+2025-03-10 10:37:46,db-02,INFO,251,Request completed
+2025-03-10 10:39:06,db-02,INFO,181,User login successful
+2025-03-10 10:39:32,web-01,INFO,303,Health check passed
+2025-03-10 10:40:10,app-02,INFO,462,Health check passed
+2025-03-10 10:41:19,db-02,INFO,333,Cache refreshed
+2025-03-10 10:42:41,web-02,INFO,712,Request completed
+2025-03-10 10:44:49,web-02,INFO,975,Cache refreshed
+2025-03-10 10:45:21,db-01,WARN,524,Retrying connection
+2025-03-10 10:46:15,app-02,INFO,426,Health check passed
+2025-03-10 10:47:56,app-02,INFO,398,Cache refreshed
+2025-03-10 10:50:36,app-02,INFO,383,Cache refreshed
+2025-03-10 10:52:02,web-02,INFO,851,Health check passed
+2025-03-10 10:54:26,db-02,INFO,305,Request completed
+2025-03-10 10:55:59,web-02,INFO,873,Health check passed
+2025-03-10 10:56:39,web-02,INFO,906,Scheduled job finished
+2025-03-10 10:57:38,db-02,INFO,292,Cache refreshed
+2025-03-10 10:59:22,db-01,INFO,191,User login successful
+2025-03-10 11:01:29,app-02,INFO,439,Scheduled job finished
+2025-03-10 11:01:54,db-01,WARN,406,Memory usage high
+2025-03-10 11:03:30,app-02,INFO,354,Health check passed
+2025-03-10 11:06:09,db-01,INFO,409,User login successful
+2025-03-10 11:07:38,app-02,INFO,339,Backup completed
+2025-03-10 11:09:41,db-02,INFO,319,User login successful
+2025-03-10 11:12:17,web-01,INFO,363,Health check passed
+2025-03-10 11:12:43,web-01,INFO,129,Cache refreshed
+2025-03-10 11:13:49,web-01,INFO,227,User login successful
+2025-03-10 11:16:05,app-01,INFO,304,Backup completed
+2025-03-10 11:18:12,app-01,INFO,350,Request completed
+2025-03-10 11:20:50,web-01,INFO,239,User login successful
+2025-03-10 11:21:27,db-02,WARN,351,Slow query detected
+2025-03-10 11:22:38,web-01,INFO,182,User login successful
+2025-03-10 11:24:59,db-02,INFO,191,Cache refreshed
+2025-03-10 11:26:24,app-01,INFO,420,Scheduled job finished
+2025-03-10 11:27:13,web-02,INFO,765,Health check passed
+2025-03-10 11:27:39,app-01,INFO,302,Cache refreshed
+2025-03-10 11:28:49,web-01,INFO,381,User login successful
+2025-03-10 11:29:35,db-02,INFO,387,Request completed
+2025-03-10 11:30:05,app-01,INFO,448,Backup completed
+2025-03-10 11:30:42,db-01,INFO,166,Cache refreshed
+2025-03-10 11:33:07,web-01,INFO,245,Scheduled job finished
+2025-03-10 11:35:24,db-02,INFO,170,Scheduled job finished
+2025-03-10 11:37:57,db-02,INFO,355,Cache refreshed
+2025-03-10 11:40:16,app-02,INFO,443,Backup completed
+2025-03-10 11:41:58,web-02,INFO,754,Backup completed
+2025-03-10 11:44:13,web-02,INFO,1001,Health check passed
+2025-03-10 11:46:10,app-01,ERROR,2692,Out of memory
+2025-03-10 11:47:16,app-02,INFO,272,Backup completed
+2025-03-10 11:48:47,db-01,INFO,301,Health check passed
+2025-03-10 11:49:09,db-01,INFO,203,User login successful
+2025-03-10 11:51:13,app-02,INFO,263,Scheduled job finished
+2025-03-10 11:53:34,db-02,INFO,309,Request completed
+2025-03-10 11:54:17,app-01,INFO,234,Backup completed
+2025-03-10 11:56:11,app-02,INFO,316,Cache refreshed
+2025-03-10 11:58:51,app-01,INFO,342,Backup completed
+2025-03-10 12:00:29,app-01,INFO,208,Backup completed
+2025-03-10 12:01:19,db-02,INFO,174,User login successful
+2025-03-10 12:02:34,db-02,INFO,381,Health check passed
+2025-03-10 12:04:06,web-01,INFO,211,User login successful
+2025-03-10 12:05:58,web-02,INFO,983,User login successful
+2025-03-10 12:07:28,web-01,INFO,343,Backup completed
+2025-03-10 12:08:20,db-02,INFO,331,Request completed
+2025-03-10 12:08:43,db-01,WARN,890,Retrying connection
+2025-03-10 12:10:30,web-02,INFO,839,Cache refreshed
+2025-03-10 12:11:19,web-01,INFO,97,Health check passed
+2025-03-10 12:11:52,web-02,INFO,998,Backup completed
+2025-03-10 12:12:33,web-02,WARN,1732,Retrying connection
+2025-03-10 12:13:50,db-01,WARN,853,Memory usage high
+2025-03-10 12:15:59,app-01,INFO,140,Health check passed
+2025-03-10 12:16:44,web-02,INFO,845,Scheduled job finished
+2025-03-10 12:17:24,web-02,INFO,992,Request completed
+2025-03-10 12:18:24,web-01,INFO,364,Cache refreshed
+2025-03-10 12:19:58,web-01,INFO,204,Scheduled job finished
+2025-03-10 12:22:14,web-01,INFO,195,Scheduled job finished
+2025-03-10 12:23:24,app-02,WARN,610,Slow query detected
+2025-03-10 12:24:52,web-02,WARN,1119,Memory usage high
+2025-03-10 12:26:25,app-02,WARN,1085,Memory usage high
+2025-03-10 12:28:28,app-01,INFO,362,Cache refreshed
+2025-03-10 12:29:08,db-01,ERROR,1884,Out of memory
+2025-03-10 12:30:32,web-01,WARN,990,Certificate expires soon
+2025-03-10 12:30:57,db-02,INFO,375,Request completed
+2025-03-10 12:32:01,app-02,INFO,366,Backup completed
+2025-03-10 12:33:07,db-01,INFO,411,Request completed
+2025-03-10 12:35:27,app-01,INFO,274,Scheduled job finished
+2025-03-10 12:36:13,web-02,INFO,963,Backup completed
+2025-03-10 12:38:15,db-01,ERROR,1180,Out of memory
+2025-03-10 12:39:39,app-01,WARN,1141,Retrying connection
+2025-03-10 12:42:10,web-01,INFO,337,Cache refreshed
+2025-03-10 12:44:15,web-01,INFO,245,Health check passed
+2025-03-10 12:46:42,db-02,INFO,106,User login successful
+2025-03-10 12:48:10,db-01,ERROR,1589,Service crashed and restarted
+2025-03-10 12:50:34,web-01,ERROR,2190,Disk write failed
+2025-03-10 12:51:55,db-02,INFO,362,Request completed
+2025-03-10 12:53:59,web-01,INFO,118,Cache refreshed
+2025-03-10 12:54:49,db-02,INFO,335,Scheduled job finished
+2025-03-10 12:56:23,db-01,INFO,372,Cache refreshed
+2025-03-10 12:58:43,web-02,INFO,784,Cache refreshed
+2025-03-10 12:59:51,db-01,INFO,229,Request completed
+2025-03-10 13:01:21,app-02,INFO,399,Backup completed
+2025-03-10 13:01:41,app-01,INFO,410,Health check passed
+2025-03-10 13:04:06,web-02,INFO,957,Backup completed
+2025-03-10 13:05:51,db-01,INFO,353,Cache refreshed
+2025-03-10 13:07:33,web-02,INFO,832,Health check passed
+2025-03-10 13:09:31,web-02,INFO,920,Request completed
+2025-03-10 13:11:12,db-02,INFO,275,Cache refreshed
+2025-03-10 13:12:10,app-02,INFO,204,Health check passed
+2025-03-10 13:13:54,web-01,INFO,285,Request completed
+2025-03-10 13:16:28,app-02,ERROR,1275,Service crashed and restarted
+2025-03-10 13:17:27,web-01,INFO,195,Backup completed
+2025-03-10 13:19:28,db-02,WARN,656,Certificate expires soon
+2025-03-10 13:21:25,app-01,INFO,359,Health check passed
+2025-03-10 13:21:54,db-01,ERROR,2292,Out of memory
+2025-03-10 13:23:12,db-02,WARN,420,Disk usage above 80 percent
+2025-03-10 13:25:25,web-02,INFO,724,Request completed
+2025-03-10 13:27:08,web-01,INFO,251,Cache refreshed
+2025-03-10 13:28:05,web-02,INFO,999,Scheduled job finished
+2025-03-10 13:29:11,web-02,INFO,1022,Cache refreshed
+2025-03-10 13:30:32,app-02,INFO,213,User login successful
+2025-03-10 13:32:50,db-02,INFO,210,Scheduled job finished
+2025-03-10 13:33:12,app-02,INFO,419,User login successful
+2025-03-10 13:33:50,app-02,INFO,440,Backup completed
+2025-03-10 13:35:58,db-02,INFO,234,User login successful
+2025-03-10 13:37:56,app-02,WARN,770,Certificate expires soon
+2025-03-10 13:39:47,db-01,WARN,1116,Memory usage high
+2025-03-10 13:40:12,db-02,INFO,84,Health check passed
+2025-03-10 13:40:44,db-01,INFO,306,User login successful
+2025-03-10 13:42:34,web-02,INFO,1027,Backup completed
+2025-03-10 13:43:29,db-02,WARN,962,Disk usage above 80 percent
+2025-03-10 13:45:08,app-02,ERROR,1727,Database connection refused
+2025-03-10 13:45:51,app-01,INFO,322,User login successful
+2025-03-10 13:47:02,web-02,INFO,897,Health check passed
+2025-03-10 13:49:30,app-01,INFO,241,Cache refreshed
+2025-03-10 13:51:05,db-02,INFO,138,Cache refreshed
+2025-03-10 13:51:44,web-02,INFO,825,Scheduled job finished
+2025-03-10 13:53:45,db-01,WARN,804,Disk usage above 80 percent
+2025-03-10 13:55:12,db-01,ERROR,1754,Out of memory
+2025-03-10 13:57:09,db-02,INFO,135,Scheduled job finished
+2025-03-10 13:58:28,app-02,ERROR,2790,Disk write failed
+2025-03-10 14:00:11,db-01,WARN,464,Retrying connection
+2025-03-10 14:01:48,db-02,INFO,151,Request completed
+2025-03-10 14:02:17,app-01,INFO,169,Request completed
+2025-03-10 14:03:37,db-01,ERROR,1929,Out of memory
+2025-03-10 14:06:15,app-02,INFO,219,Cache refreshed
+2025-03-10 14:07:00,app-02,INFO,283,Request completed
+2025-03-10 14:08:54,web-02,INFO,830,Backup completed
+2025-03-10 14:09:39,db-02,INFO,410,Backup completed
+2025-03-10 14:10:14,app-02,INFO,202,Cache refreshed
+2025-03-10 14:10:57,db-02,INFO,407,Health check passed
+2025-03-10 14:11:22,web-01,INFO,184,User login successful
+2025-03-10 14:12:34,web-01,INFO,343,User login successful
+2025-03-10 14:13:49,web-02,INFO,785,Health check passed
+2025-03-10 14:14:09,app-01,INFO,184,User login successful
+2025-03-10 14:16:47,app-01,INFO,166,Scheduled job finished
+2025-03-10 14:17:13,web-02,ERROR,3167,Database connection refused
+2025-03-10 14:18:55,web-01,INFO,86,User login successful
+2025-03-10 14:21:02,db-01,ERROR,1130,Service crashed and restarted
+2025-03-10 14:23:16,app-01,INFO,165,Cache refreshed
+2025-03-10 14:25:44,web-02,INFO,732,Scheduled job finished
+2025-03-10 14:28:17,app-01,INFO,125,Request completed
+2025-03-10 14:30:39,app-02,INFO,195,Cache refreshed
+2025-03-10 14:32:52,web-01,INFO,224,Health check passed
+2025-03-10 14:33:49,web-01,INFO,379,Scheduled job finished
+2025-03-10 14:36:29,db-02,INFO,385,Health check passed
+2025-03-10 14:38:04,app-02,INFO,360,Request completed
+2025-03-10 14:38:53,db-02,INFO,362,Scheduled job finished
+2025-03-10 14:40:08,app-02,INFO,256,Cache refreshed
+2025-03-10 14:41:54,app-02,INFO,188,Backup completed
+2025-03-10 14:44:03,app-01,INFO,301,User login successful
+2025-03-10 14:46:24,web-01,WARN,387,Disk usage above 80 percent
+2025-03-10 14:48:34,web-01,INFO,250,User login successful
+2025-03-10 14:49:09,db-01,INFO,447,Backup completed
+2025-03-10 14:50:00,app-02,INFO,480,Cache refreshed
+2025-03-10 14:50:33,app-01,INFO,290,Request completed
+2025-03-10 14:53:02,web-02,INFO,956,User login successful
+2025-03-10 14:53:49,app-01,INFO,298,Request completed
+2025-03-10 14:55:20,db-01,WARN,839,Certificate expires soon
+2025-03-10 14:55:46,db-01,INFO,296,Request completed
+2025-03-10 14:56:52,app-01,INFO,268,Backup completed
+2025-03-10 14:58:41,web-01,INFO,133,Health check passed
+2025-03-10 15:00:43,web-01,INFO,384,Request completed
+2025-03-10 15:01:26,db-02,INFO,272,Cache refreshed
+2025-03-10 15:03:42,app-01,INFO,269,Scheduled job finished
+2025-03-10 15:05:25,db-01,INFO,186,User login successful
+2025-03-10 15:06:25,db-01,ERROR,1167,Out of memory
+2025-03-10 15:08:38,db-02,INFO,390,Cache refreshed
+2025-03-10 15:10:44,app-01,INFO,372,Request completed
+2025-03-10 15:12:32,app-02,WARN,1074,Certificate expires soon
+2025-03-10 15:14:56,db-01,INFO,183,User login successful
+2025-03-10 15:16:57,db-01,ERROR,1418,Out of memory
+2025-03-10 15:18:11,web-02,INFO,858,Backup completed
+2025-03-10 15:19:01,web-01,INFO,280,User login successful
+2025-03-10 15:19:54,app-02,INFO,257,Health check passed
+2025-03-10 15:21:44,web-01,INFO,81,Cache refreshed
+2025-03-10 15:22:08,app-02,INFO,300,Health check passed
+2025-03-10 15:24:17,db-01,INFO,487,Cache refreshed
+2025-03-10 15:25:51,web-01,INFO,226,User login successful
+2025-03-10 15:28:08,db-02,INFO,125,Cache refreshed
+2025-03-10 15:28:55,web-02,INFO,915,Health check passed
+2025-03-10 15:29:35,app-02,INFO,313,User login successful
+2025-03-10 15:31:20,web-02,WARN,1598,Disk usage above 80 percent
+2025-03-10 15:33:55,db-01,ERROR,2589,Out of memory
+2025-03-10 15:35:44,db-02,INFO,410,User login successful
+2025-03-10 15:37:04,web-01,INFO,161,User login successful
+2025-03-10 15:38:03,db-02,WARN,1111,Retrying connection
+2025-03-10 15:40:21,db-01,INFO,389,Scheduled job finished
+2025-03-10 15:42:03,db-02,INFO,305,Request completed
+2025-03-10 15:44:23,app-02,INFO,280,Health check passed
+2025-03-10 15:44:57,app-01,INFO,268,Cache refreshed
+2025-03-10 15:47:12,web-01,WARN,593,Disk usage above 80 percent
+2025-03-10 15:47:55,db-01,INFO,356,Cache refreshed
+2025-03-10 15:48:25,app-02,INFO,432,Scheduled job finished
+2025-03-10 15:49:33,app-01,INFO,366,User login successful
+2025-03-10 15:50:08,app-02,WARN,731,Disk usage above 80 percent
+2025-03-10 15:52:37,db-02,INFO,206,Scheduled job finished
+2025-03-10 15:54:49,app-02,INFO,452,User login successful
+2025-03-10 15:56:42,app-01,INFO,308,Cache refreshed
+2025-03-10 15:58:28,db-02,INFO,403,Scheduled job finished
+2025-03-10 16:00:13,web-01,INFO,345,Scheduled job finished
+2025-03-10 16:02:11,app-01,INFO,446,Health check passed
+2025-03-10 16:03:09,app-01,WARN,1029,Slow query detected
+2025-03-10 16:04:58,app-01,INFO,449,Cache refreshed
+2025-03-10 16:05:51,db-01,INFO,203,Backup completed
+2025-03-10 16:07:47,db-02,INFO,145,Scheduled job finished
+2025-03-10 16:10:21,web-01,INFO,276,Health check passed
+2025-03-10 16:12:13,web-01,INFO,152,User login successful
+2025-03-10 16:14:00,app-02,INFO,210,User login successful
+2025-03-10 16:14:39,app-01,INFO,161,Health check passed
+2025-03-10 16:17:17,db-02,INFO,99,Scheduled job finished
+2025-03-10 16:19:03,db-01,ERROR,1771,Database connection refused
+2025-03-10 16:20:04,web-02,INFO,1029,User login successful
+2025-03-10 16:22:16,web-01,INFO,181,Cache refreshed
+2025-03-10 16:23:48,db-02,INFO,199,Health check passed
+2025-03-10 16:25:09,app-01,INFO,350,User login successful
+2025-03-10 16:27:03,db-02,INFO,305,Cache refreshed
+2025-03-10 16:28:35,app-02,INFO,354,User login successful
+2025-03-10 16:29:46,db-01,ERROR,1512,Connection timed out
+2025-03-10 16:32:09,app-01,INFO,162,Scheduled job finished
+2025-03-10 16:34:41,web-01,INFO,142,Backup completed
+2025-03-10 16:36:56,db-01,ERROR,1895,Connection timed out
+2025-03-10 16:38:12,app-02,INFO,153,Cache refreshed
+2025-03-10 16:38:45,app-02,INFO,260,Cache refreshed
+2025-03-10 16:39:25,app-01,INFO,273,Request completed
+2025-03-10 16:41:10,web-02,WARN,1243,Retrying connection
+2025-03-10 16:42:05,db-02,INFO,395,Request completed
+2025-03-10 16:42:45,web-01,INFO,136,Health check passed
+2025-03-10 16:45:20,app-02,WARN,675,Slow query detected
+2025-03-10 16:46:57,web-01,WARN,729,Certificate expires soon
+2025-03-10 16:49:14,web-01,INFO,315,Health check passed
+2025-03-10 16:51:51,web-01,INFO,354,User login successful
+2025-03-10 16:52:47,app-01,INFO,424,Backup completed
+2025-03-10 16:54:08,db-01,INFO,500,Scheduled job finished
+2025-03-10 16:54:49,db-01,INFO,194,Health check passed
+2025-03-10 16:57:28,db-01,INFO,419,Health check passed
+2025-03-10 16:57:53,app-02,INFO,162,Scheduled job finished
+2025-03-10 16:59:52,app-01,INFO,118,Backup completed
+2025-03-10 17:00:29,app-01,INFO,446,Scheduled job finished
+2025-03-10 17:01:15,db-01,INFO,330,User login successful
+2025-03-10 17:01:46,app-01,INFO,439,User login successful
+2025-03-10 17:04:04,db-02,INFO,173,User login successful
+2025-03-10 17:04:40,db-02,INFO,314,Request completed
+2025-03-10 17:06:15,web-02,WARN,1154,Disk usage above 80 percent
+2025-03-10 17:07:55,app-01,INFO,388,Cache refreshed
+2025-03-10 17:09:19,web-01,INFO,157,Backup completed
+2025-03-10 17:11:10,web-01,INFO,229,Backup completed
+2025-03-10 17:12:01,app-01,INFO,314,Scheduled job finished
+2025-03-10 17:14:13,app-02,INFO,235,Cache refreshed
+2025-03-10 17:16:40,app-01,INFO,375,Backup completed
+2025-03-10 17:17:21,db-02,INFO,300,Health check passed
+2025-03-10 17:18:27,db-01,WARN,505,Disk usage above 80 percent
+2025-03-10 17:20:10,db-02,INFO,308,Health check passed
+2025-03-10 17:22:19,web-02,INFO,889,Cache refreshed
+2025-03-10 17:22:49,db-02,INFO,260,Health check passed
+2025-03-10 17:25:00,app-01,INFO,139,Request completed
+2025-03-10 17:27:03,app-01,INFO,191,Request completed
+2025-03-10 17:27:59,db-01,INFO,384,Request completed
+2025-03-10 17:28:51,web-01,INFO,390,Backup completed
+2025-03-10 17:30:43,app-02,INFO,156,Health check passed
+2025-03-10 17:31:42,db-02,INFO,269,Backup completed
+2025-03-10 17:33:55,web-01,INFO,331,Backup completed
+2025-03-10 17:35:56,app-01,INFO,237,Request completed
+2025-03-10 17:36:22,db-02,INFO,345,Cache refreshed
+2025-03-10 17:37:12,app-01,INFO,338,User login successful
+2025-03-10 17:38:45,db-02,INFO,331,User login successful
+2025-03-10 17:39:36,web-02,INFO,941,User login successful
+2025-03-10 17:41:49,web-01,INFO,223,Scheduled job finished
+2025-03-10 17:43:37,db-02,WARN,875,Memory usage high
+2025-03-10 17:45:13,web-02,INFO,1036,User login successful
+2025-03-10 17:47:05,db-01,WARN,605,Slow query detected
+2025-03-10 17:48:25,app-02,ERROR,2114,Disk write failed
+2025-03-10 17:50:19,app-02,INFO,422,User login successful
+2025-03-10 17:51:01,web-01,INFO,305,Health check passed
+2025-03-10 17:53:06,app-02,INFO,177,User login successful
+2025-03-10 17:54:47,db-02,WARN,797,Certificate expires soon
+2025-03-10 17:56:35,web-02,INFO,992,Scheduled job finished
+2025-03-10 17:57:41,web-02,INFO,738,Request completed
+2025-03-10 18:00:13,web-02,INFO,792,Backup completed
+2025-03-10 18:01:30,app-01,INFO,375,Backup completed
+2025-03-10 18:02:10,app-01,INFO,392,Backup completed
+2025-03-10 18:03:02,db-02,INFO,353,Request completed
+2025-03-10 18:05:30,db-02,INFO,377,User login successful
+2025-03-10 18:06:33,db-02,INFO,389,Backup completed
+2025-03-10 18:07:03,web-01,WARN,956,Certificate expires soon
+2025-03-10 18:08:30,db-02,INFO,372,Cache refreshed
+2025-03-10 18:08:57,app-02,INFO,419,Backup completed
+2025-03-10 18:10:34,app-02,INFO,347,Backup completed
+2025-03-10 18:12:50,web-01,INFO,140,Cache refreshed
+2025-03-10 18:14:56,app-02,INFO,314,Health check passed
+2025-03-10 18:15:52,app-01,INFO,273,Scheduled job finished
+2025-03-10 18:17:40,app-02,WARN,759,Certificate expires soon
+2025-03-10 18:18:27,app-01,INFO,172,Backup completed
+2025-03-10 18:20:42,web-02,INFO,735,Backup completed
+2025-03-10 18:22:40,db-01,INFO,241,Backup completed
+2025-03-10 18:24:20,web-02,INFO,965,Health check passed
+2025-03-10 18:26:39,app-02,INFO,394,Request completed
+2025-03-10 18:27:22,app-02,INFO,263,User login successful
+2025-03-10 18:29:12,web-01,WARN,806,Certificate expires soon
+2025-03-10 18:31:32,app-01,INFO,165,Cache refreshed
+2025-03-10 18:32:26,app-01,INFO,316,Backup completed
+2025-03-10 18:32:57,app-02,WARN,955,Slow query detected
+2025-03-10 18:34:49,db-01,WARN,795,Certificate expires soon
+2025-03-10 18:37:04,db-01,WARN,1038,Certificate expires soon
+2025-03-10 18:37:54,web-02,INFO,911,Backup completed
+2025-03-10 18:39:40,db-01,INFO,233,User login successful
+2025-03-10 18:42:10,app-02,INFO,163,Request completed
+2025-03-10 18:43:05,db-02,INFO,322,Health check passed
+2025-03-10 18:45:21,web-02,INFO,973,User login successful
+2025-03-10 18:47:04,db-01,WARN,802,Certificate expires soon
+2025-03-10 18:48:40,db-01,WARN,921,Certificate expires soon
+2025-03-10 18:51:05,db-02,INFO,323,Request completed
+2025-03-10 18:52:59,app-01,INFO,323,Health check passed
+2025-03-10 18:54:37,db-02,INFO,402,Request completed
+2025-03-10 18:56:58,app-01,INFO,406,Health check passed
+2025-03-10 18:58:16,db-02,WARN,811,Slow query detected
+2025-03-10 19:00:50,db-02,INFO,274,User login successful
+2025-03-10 19:02:12,web-01,INFO,116,User login successful
+2025-03-10 19:02:36,app-02,INFO,217,Cache refreshed
+2025-03-10 19:03:48,app-02,INFO,453,Cache refreshed
+2025-03-10 19:04:23,db-02,INFO,186,Health check passed
+2025-03-10 19:06:06,db-02,INFO,272,Backup completed
+2025-03-10 19:07:10,app-02,INFO,315,Health check passed
+2025-03-10 19:09:00,db-02,INFO,409,Scheduled job finished
+2025-03-10 19:10:27,db-01,INFO,286,Backup completed
+2025-03-10 19:12:03,web-02,INFO,862,Backup completed
+2025-03-10 19:13:16,db-02,INFO,242,Cache refreshed
+2025-03-10 19:15:05,db-01,INFO,300,Backup completed
+2025-03-10 19:15:56,db-01,INFO,354,Cache refreshed
+2025-03-10 19:17:44,web-02,INFO,857,Scheduled job finished
+2025-03-10 19:18:24,app-01,INFO,445,Backup completed
+2025-03-10 19:20:46,web-02,INFO,985,Backup completed
+2025-03-10 19:22:15,web-02,WARN,1708,Certificate expires soon
+2025-03-10 19:23:36,web-02,WARN,1493,Slow query detected
+2025-03-10 19:24:55,web-01,WARN,638,Retrying connection
+2025-03-10 19:25:40,db-02,INFO,82,Health check passed
+2025-03-10 19:26:40,app-02,INFO,383,Cache refreshed
+2025-03-10 19:27:51,app-01,INFO,440,Request completed
+2025-03-10 19:28:33,db-02,INFO,353,Scheduled job finished
+2025-03-10 19:29:02,web-02,INFO,800,Request completed
+2025-03-10 19:31:03,app-02,INFO,288,Request completed
+2025-03-10 19:31:25,app-01,INFO,164,Backup completed
+2025-03-10 19:32:57,app-02,INFO,418,Health check passed
+2025-03-10 19:35:23,web-02,INFO,949,Backup completed
+2025-03-10 19:36:32,web-01,INFO,294,Scheduled job finished
+2025-03-10 19:37:57,db-02,INFO,252,Backup completed
+2025-03-10 19:39:06,web-02,INFO,1037,Cache refreshed
+2025-03-10 19:41:15,db-01,WARN,810,Disk usage above 80 percent
+2025-03-10 19:42:22,web-02,INFO,837,Request completed
+2025-03-10 19:43:48,app-02,INFO,276,Backup completed
+2025-03-10 19:45:25,db-01,INFO,165,Backup completed
+2025-03-10 19:47:17,db-02,INFO,140,Cache refreshed
+2025-03-10 19:48:55,web-02,INFO,967,Scheduled job finished
+2025-03-10 19:50:34,db-02,INFO,231,Backup completed
+2025-03-10 19:51:50,web-02,INFO,954,User login successful
+2025-03-10 19:54:06,db-02,INFO,271,Cache refreshed
+2025-03-10 19:56:46,app-02,INFO,480,User login successful
+2025-03-10 19:58:09,db-02,INFO,121,Health check passed
+2025-03-10 20:00:23,db-01,INFO,199,Health check passed
+2025-03-10 20:01:11,web-01,INFO,318,User login successful
+2025-03-10 20:03:48,web-02,INFO,976,Cache refreshed
+2025-03-10 20:04:37,db-02,INFO,378,Cache refreshed
+2025-03-10 20:05:20,db-01,INFO,188,Cache refreshed
+2025-03-10 20:06:13,db-01,INFO,448,Request completed
+2025-03-10 20:08:31,db-02,INFO,91,Cache refreshed
+2025-03-10 20:09:56,web-01,INFO,356,Request completed
+2025-03-10 20:10:27,app-02,INFO,172,Health check passed
+2025-03-10 20:11:02,web-01,INFO,301,Request completed
+2025-03-10 20:12:35,app-02,INFO,209,Scheduled job finished
+2025-03-10 20:14:42,app-01,INFO,305,Cache refreshed
+2025-03-10 20:16:38,app-02,WARN,1057,Certificate expires soon
+2025-03-10 20:17:32,db-02,INFO,140,User login successful
+2025-03-10 20:20:09,app-02,INFO,254,Request completed
+2025-03-10 20:20:34,app-01,INFO,388,Cache refreshed
+2025-03-10 20:23:10,app-02,INFO,266,Cache refreshed
+2025-03-10 20:24:58,web-02,INFO,767,Request completed
+2025-03-10 20:27:05,db-01,INFO,168,User login successful
+2025-03-10 20:28:17,web-01,WARN,334,Retrying connection
+2025-03-10 20:28:49,web-02,INFO,915,Cache refreshed
+2025-03-10 20:30:08,db-01,ERROR,2768,Connection timed out
+2025-03-10 20:31:03,db-01,INFO,279,Scheduled job finished
+2025-03-10 20:32:44,db-01,INFO,324,User login successful
+2025-03-10 20:34:21,web-02,INFO,976,User login successful
+2025-03-10 20:36:26,app-01,INFO,395,Health check passed
+2025-03-10 20:37:30,db-02,INFO,364,Cache refreshed
+2025-03-10 20:38:02,app-01,INFO,305,Health check passed
+2025-03-10 20:39:43,db-02,INFO,156,Backup completed
+2025-03-10 20:41:39,web-02,INFO,952,User login successful
+2025-03-10 20:42:56,app-01,INFO,183,Cache refreshed
+2025-03-10 20:43:30,db-01,INFO,373,Health check passed
+2025-03-10 20:46:05,web-02,INFO,840,User login successful
+2025-03-10 20:47:49,db-02,WARN,780,Memory usage high
+2025-03-10 20:48:32,db-01,INFO,257,Request completed
+2025-03-10 20:50:00,app-02,INFO,448,Request completed
+2025-03-10 20:50:38,web-02,INFO,1010,Scheduled job finished
+2025-03-10 20:51:53,app-02,INFO,310,Backup completed
+2025-03-10 20:52:16,web-02,INFO,770,Scheduled job finished
+2025-03-10 20:54:38,web-02,INFO,814,Cache refreshed
+2025-03-10 20:55:59,db-01,WARN,689,Retrying connection
+2025-03-10 20:58:18,db-01,INFO,317,Backup completed
+2025-03-10 21:00:10,db-01,INFO,398,Request completed
+2025-03-10 21:02:30,app-01,INFO,299,Backup completed
+2025-03-10 21:04:35,web-01,INFO,173,Scheduled job finished
+2025-03-10 21:05:32,web-01,INFO,359,Health check passed
+2025-03-10 21:07:38,app-01,INFO,278,User login successful
+2025-03-10 21:09:35,db-01,INFO,415,Health check passed
+2025-03-10 21:11:21,app-01,INFO,360,Scheduled job finished
+2025-03-10 21:13:46,app-02,INFO,320,User login successful
+2025-03-10 21:14:41,db-02,INFO,174,Health check passed
+2025-03-10 21:15:16,db-01,ERROR,2734,Connection timed out
+2025-03-10 21:15:48,web-01,INFO,382,User login successful
+2025-03-10 21:16:25,db-02,INFO,191,Health check passed
+2025-03-10 21:18:41,app-01,WARN,1003,Certificate expires soon
+2025-03-10 21:21:04,db-02,INFO,83,Health check passed
+2025-03-10 21:23:09,web-01,ERROR,2379,Out of memory
+2025-03-10 21:25:46,app-01,ERROR,2615,Service crashed and restarted
+2025-03-10 21:26:51,web-01,INFO,328,User login successful
+2025-03-10 21:28:12,web-02,INFO,839,Backup completed
+2025-03-10 21:29:40,app-02,WARN,795,Retrying connection
+2025-03-10 21:31:02,db-02,INFO,121,Scheduled job finished
+2025-03-10 21:31:30,web-01,INFO,253,Health check passed
+2025-03-10 21:33:51,web-01,INFO,147,Request completed
+2025-03-10 21:36:18,app-02,INFO,309,Health check passed
+2025-03-10 21:37:02,db-01,INFO,277,User login successful
+2025-03-10 21:39:23,app-01,WARN,426,Memory usage high
+2025-03-10 21:42:02,db-01,INFO,251,Backup completed
+2025-03-10 21:42:26,web-02,INFO,913,Request completed
+2025-03-10 21:44:02,web-02,INFO,1000,Cache refreshed
+2025-03-10 21:46:40,app-01,INFO,181,Scheduled job finished
+2025-03-10 21:47:20,db-01,INFO,337,Request completed
+2025-03-10 21:48:05,app-02,INFO,178,Backup completed
+2025-03-10 21:50:06,app-01,ERROR,1509,Service crashed and restarted
+2025-03-10 21:52:31,web-02,INFO,902,Cache refreshed
+2025-03-10 21:53:38,db-02,INFO,274,Request completed
+2025-03-10 21:55:13,web-02,INFO,752,Backup completed
+2025-03-10 21:56:12,app-02,INFO,464,User login successful
+2025-03-10 21:58:11,app-01,INFO,156,Request completed
+2025-03-10 21:59:49,app-02,INFO,278,Request completed
+2025-03-10 22:00:42,web-01,INFO,289,Health check passed
+2025-03-10 22:03:13,app-02,WARN,471,Memory usage high
+2025-03-10 22:03:56,db-01,INFO,326,Cache refreshed
+2025-03-10 22:04:19,app-01,INFO,153,Scheduled job finished
+2025-03-10 22:05:41,db-01,INFO,354,User login successful
+2025-03-10 22:06:36,app-01,INFO,362,User login successful
+2025-03-10 22:07:12,web-02,INFO,925,Backup completed
+2025-03-10 22:09:35,web-01,INFO,186,Scheduled job finished
+2025-03-10 22:12:01,db-01,INFO,394,Request completed
+2025-03-10 22:12:55,app-01,ERROR,1760,Out of memory
+2025-03-10 22:14:52,app-01,INFO,330,Scheduled job finished
+2025-03-10 22:15:46,app-01,INFO,212,Cache refreshed
+2025-03-10 22:17:26,web-02,INFO,873,Backup completed
+2025-03-10 22:19:51,db-01,INFO,326,Cache refreshed
+2025-03-10 22:21:22,app-02,INFO,428,User login successful
+2025-03-10 22:24:01,web-02,INFO,991,Request completed
+2025-03-10 22:26:19,db-02,INFO,229,Scheduled job finished
+2025-03-10 22:26:56,app-02,INFO,211,Scheduled job finished
+2025-03-10 22:28:33,web-02,INFO,788,Scheduled job finished
+2025-03-10 22:30:41,app-02,WARN,992,Retrying connection
+2025-03-10 22:32:43,db-01,INFO,374,Health check passed
+2025-03-10 22:33:12,app-01,INFO,384,Health check passed
+2025-03-10 22:33:53,web-01,INFO,396,Scheduled job finished
+2025-03-10 22:35:43,web-02,INFO,732,Health check passed
+2025-03-10 22:37:45,app-01,INFO,330,Request completed
+2025-03-10 22:38:07,web-01,INFO,321,Scheduled job finished
+2025-03-10 22:40:39,db-01,INFO,454,User login successful
+2025-03-10 22:42:53,app-01,INFO,411,Scheduled job finished
+2025-03-10 22:45:21,web-02,INFO,722,Cache refreshed
+2025-03-10 22:46:07,app-01,INFO,153,Request completed
+2025-03-10 22:47:03,app-01,INFO,343,User login successful
+2025-03-10 22:49:36,app-02,INFO,189,Cache refreshed
+2025-03-10 22:51:51,app-01,WARN,395,Disk usage above 80 percent
+2025-03-10 22:52:16,app-01,INFO,194,Scheduled job finished
+2025-03-10 22:53:38,db-01,ERROR,1327,Out of memory
+2025-03-10 22:55:47,app-02,INFO,347,Scheduled job finished
+2025-03-10 22:56:54,web-02,INFO,931,Cache refreshed
+2025-03-10 22:57:21,db-02,INFO,181,Cache refreshed
+2025-03-10 22:59:30,app-02,ERROR,1419,Database connection refused
+2025-03-10 23:01:01,db-02,INFO,112,Health check passed
+2025-03-10 23:01:47,db-01,ERROR,1667,Database connection refused
+2025-03-10 23:04:04,web-01,INFO,310,Health check passed
+2025-03-10 23:05:44,db-01,WARN,801,Certificate expires soon
+2025-03-10 23:06:33,app-01,INFO,344,Health check passed
+2025-03-10 23:07:37,db-02,INFO,232,Health check passed
+2025-03-10 23:08:18,db-02,INFO,140,User login successful
