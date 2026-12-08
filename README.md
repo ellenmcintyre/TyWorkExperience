@@ -10,3 +10,7 @@ for example Masterclass = this many hours
 
 let me know if you have any issues or get confused about something.
 
+the Newtown slides for for the robot cars
+
+we can swap between all tasks so you dont get bored of one 
+
